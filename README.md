@@ -1,4 +1,27 @@
+# 💫 Hi 👋, I'm Niladri Sekhar Mukherjee
+**A passionate Senior Software Engineer || AI Architect || Cloud & Automation Specialist from India**
 
+Email Me 👉 ✉️ **niladrisekharmukherjee3199@gmail.com** for Collaboration/Projects or Opportunities 🚀
+
+- 🔭 **I’m currently working on:** AI-powered automation platforms using N8n, Copilot Studio & Azure OpenAI  
+- 🌱 **I’m currently learning:** Advanced LLM architectures, RAG systems & scalable AI agents  
+- 👯 **I’m looking to collaborate on:** AI-driven products, backend systems & cloud-native architectures  
+- 🤔 **I’m looking for help with:** Building highly scalable AI agents & distributed systems  
+- 💬 **Ask me about:** Node.js, AI integrations, system design, automation workflows  
+- 📫 **How to reach me:** niladrisekharmukherjee3199@gmail.com  
+- 😄 **Pronouns:** He/Him  
+- ⚡ **Fun fact:** I turn complex workflows into intelligent automation 🚀
+
+- ## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Niladri310609&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+
+  <!-- Snake Game Repo View -->
+  <div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
+
+  
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/niladri1999) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:niladrisekharmukherjee3199@gmail.com) 
 
@@ -9,8 +32,7 @@
 ![](https://streak-stats.demolab.com/?user=Niladri310609&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Niladri310609&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Niladri310609&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
